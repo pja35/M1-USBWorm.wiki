@@ -6,9 +6,11 @@ Nom du projet : USB Worm
 
 Présentation :
 
-Le but de notre projet est d’implémenter un ver usb (USB worm) qui doit servir à des fins éducatives. En effet, le client veut un programme pouvant servir à démontrer les mécanismes ainsi que les dangers d’un tel programme à une classe de lycéens. 
+  Il s'agit de réaliser un ver USB (USB Worm) éducatif.
 
-Pour cela, l’enseignant doit pouvoir lancer le programme de manière sécurisée et avoir un résultat visible. 
+En effet, le ver est un fichier exécutable qui se propage ; ici, nous devrons faire en sorte qu'il parte d'une clé USB 1 et peut se propager sur tout autre support USB.
+
+D'autre part comme le client est un enseignant du secondaire, il souhaite pouvoir sensibiliser ces étudiants à une des menaces informatiques existante.
 
 
 Auteurs :
