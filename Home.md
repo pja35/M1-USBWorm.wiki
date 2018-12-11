@@ -1,8 +1,31 @@
 ### Bienvenue sur le wiki du ver usb
 
+# Informations générales
+
+Nom du projet : USB Worm
+
+Présentation :
+
 Le but de notre projet est d’implémenter un ver usb (USB worm) qui doit servir à des fins éducatives. En effet, le client veut un programme pouvant servir à démontrer les mécanismes ainsi que les dangers d’un tel programme à une classe de lycéens. 
 
 Pour cela, l’enseignant doit pouvoir lancer le programme de manière sécurisée et avoir un résultat visible. 
+
+
+Auteurs :
+
+* Julie DESAINTLEGER
+* Quentin FILORI 
+* Idriss LOPES SANCHES 
+* Mathieu REMY
+
+Encadrants :
+
+* Pablo ARRIGHI
+* Kevin PERROT
+* Laurent TICHIT
+
+# Informations techniques
+
 
 ## 1] Guide d'installation 
 L’installation se déroule en plusieurs étapes, tout d’abord créer la machine virtuelle. 
