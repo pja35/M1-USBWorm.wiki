@@ -15,10 +15,10 @@ D'autre part comme le client est un enseignant du secondaire, il souhaite pouvoi
 
 Auteurs :
 
-* Julie DESAINTLEGER
-* Quentin FILORI 
-* Idriss LOPES SANCHES 
-* Mathieu REMY
+* Julie DESAINTLEGER : julie.desaintleger@etu.univ-amu.fr
+* Quentin FILORI : quentin.filori@etu.univ-amu.fr
+* Idriss LOPES SANCHES : idriss.lopes-sanches@etu.univ-amu.fr
+* Mathieu REMY : mathieu.remy@etu.univ-amu.fr
 
 Encadrants :
 
