@@ -60,7 +60,7 @@ Une fois la machine virtuelle mise en place, passons à la démonstration du pro
 
 ![Sous la VM utilisation d'un support USB](https://github.com/Julie-Desaintleger/M1-USBWorm/blob/master/Documents/Images%20pour%20le%20wiki/cle_usb.png)
  
-* Pour exécuter le script il suffit de double cliquer dessus et nous obtiendrons donc ce résultat.
+* Pour exécuter le script, il faut tout d'abord placer le dossier "build" à la racine de la clé, faire une copie des fichiers "tk86t.dll", "tcl86t.dll" et "launch_all.vbs" à la racine de la clé. Il suffit ensuite de double cliquer dessus et nous obtiendrons donc ce résultat.
 
 ![resultat execution script](https://github.com/Julie-Desaintleger/M1-USBWorm/blob/master/Documents/Images%20pour%20le%20wiki/buzz_copiePC.png)
 
