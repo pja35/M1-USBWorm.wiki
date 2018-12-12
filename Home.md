@@ -95,4 +95,8 @@ Notre projet concerne uniquement Windows 10, une adaptation aux autres versions 
 
 ## 6] Guide de reprise M1
 
+Comme le langage imposé est le python, il fait partie des prérequis nécessaire à la compréhension du code. Ainsi qu’une connaissance des scripts bat et vbs sera utile.
 
+Le format vbs est un langage de script sur Windows qui nous permet de faire tous ces lancements et de lancer des processus Windows comme par exemple la console. En regardant notre schéma d’architecture vous pouvez voir qu’ils servent à lancer les exécutables (plusieurs en ce qui concerne launch_all). Même si cela peut rendre l’architecture un peu obscure c’est nécessaire au lancement du programme de façon dite « caché ».
+
+Notre programme est basé sur une faille de Microsoft qui nous permet d’obtenir les droits administrateurs en modifiant les clefs registre.  Comme une faille est « temporaire », il est possible qu’il faille chercher une nouvelle faille pour permettre au projet de fonctionner, on vous recommande ainsi de voir les failles exploitables (par exemple sur security focus). 
