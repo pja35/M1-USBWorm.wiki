@@ -55,6 +55,7 @@ L’installation se déroule en plusieurs étapes, tout d’abord créer la mach
 
 
 Une fois la machine virtuelle mise en place, passons à la démonstration du programme proprement dite. Pour cela, il faut tout d'abord compiler le programme avec Python à l'aide de la ligne:
+
 `py -3.6 setup.py build`
 
 * Pour pouvoir utiliser une clé USB sur VirtualBox il faut cliquer sur celle souhaitée dans Périphériques -> USB
@@ -69,6 +70,10 @@ Une fois la machine virtuelle mise en place, passons à la démonstration du pro
 
 ![copie vers USB](https://github.com/Julie-Desaintleger/M1-USBWorm/blob/master/Documents/Images%20pour%20le%20wiki/buzz_copieUSB.png)
  
+
+Lorsque les tests sont terminés, il faut supprimer les clés de registres aux emplacements suivants:
+   * HKEY_CURRENT_USER\Software\Classes\ms-settings (le dossier en lui même ainsi que toute ses sous clés)
+   * HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run\buzz (seulement la clé nommée buzz)
 
 ## 3] Architecture du projet 
 
