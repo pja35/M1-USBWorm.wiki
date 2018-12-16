@@ -54,9 +54,13 @@ L’installation se déroule en plusieurs étapes, tout d’abord créer la mach
 * Suivre ensuite l’installation de Windows, il n’y a aucune subtilité.
 
 
-Une fois la machine virtuelle mise en place, passons à la démonstration du programme proprement dite. Pour cela, il faut tout d'abord compiler le programme avec Python à l'aide de la ligne:
+Une fois la machine virtuelle mise en place, passons à la démonstration du programme proprement dite. Pour cela, il faut impérativement avoir **Python 3.6** et compiler à l'aide de la ligne:
 
-`py -3.6 setup.py build`
+  `py -3.6 setup.py build` (dans une console bash)
+
+ou
+
+  `python.exe setup.py build` (dans l'invité de commande de Windows)
 
 * Pour pouvoir utiliser une clé USB sur VirtualBox il faut cliquer sur celle souhaitée dans Périphériques -> USB
 
